@@ -23,7 +23,7 @@ Warsaw, Poland (CET) · remote · English & Polish.
 - **Infra & tests:** Cloudflare Workers & D1 · AWS · GCP · Docker · GitHub Actions · Vitest · Playwright
 
 ### Recent work
-**Po Włosku**: website, online shop and back-office POS (orders, recipes, shopping lists) for a food business, with a Claude MCP server on top. 37% of orders now come through the site, and it costs $0/month to run. The code is private. See it live at [powlosku.pl](https://powlosku.pl).
+**Po Włosku**: website, online shop and back-office POS (orders, recipes, shopping lists) for a food business, with an MCP server on top that works with both Claude and ChatGPT. 37% of orders now come through the site, and the shop itself runs at $0/month. The code is private. See it live at [cateringpowlosku.pl](https://cateringpowlosku.pl).
 
 <img src="po-wlosku-pos.png" alt="Po Włosku back-office POS: the day view with the week's orders (demo data)" width="720">
 
