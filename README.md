@@ -10,7 +10,7 @@ Warsaw, Poland (CET) · remote · English & Polish.
 - **Custom business software**: internal systems and integrations for 5–100-person companies.
 
 ### Experience
-- **SSV Labs** (2024–2026): data-ingestion services, RAG pipeline and MCP-connected services for an AI productivity platform; earlier, full-stack Web3 apps (Next.js, NestJS, The Graph).
+- **SSV Labs** (2024–2026): data-ingestion services, RAG pipeline and MCP-connected services for an AI productivity platform; main contributor to the [Ethera SDK](https://www.npmjs.com/package/@ssv-labs/ethera-sdk) (ERC-4337 smart accounts, cross-chain transactions); features for [SSV Staking](https://stake.ssv.network), the SSV web app, explorer and SDK. Public commits as [Chris-ssvlabs](https://github.com/ssvlabs/ssv-sdk/commits?author=Chris-ssvlabs).
 - **Koii Network** (2021–2023): On-chain UI Lead of a 5-person team; Electron node app and wallet reaching 100k+ users and 50k+ running nodes.
 - **Emerson** (2023–2024): Angular/NgRx UI for industrial sensor-network monitoring.
 - Earlier: banking, car sharing and clean-energy financing (Hyperledger Fabric) at ITDS, Accenture and Oracle Maxymiser.
@@ -20,7 +20,7 @@ Warsaw, Poland (CET) · remote · English & Polish.
 - **Also:** Angular · Vue · Electron · Astro · GraphQL · Tailwind · TanStack
 - **AI:** LLM APIs · RAG · pgvector · MCP · Claude Code
 - **Web3:** Solidity · Hardhat · Foundry · Wagmi · Viem · The Graph · Solana
-- **Infra & tests:** Cloudflare Workers & D1 · AWS · GCP · Docker · GitHub Actions · Vitest · Playwright
+- **Infra & tests:** Cloudflare Workers & D1 · AWS · Docker · GitHub Actions · Vitest · Playwright
 
 ### Recent work
 **Po Włosku**: website, online shop and back-office POS (orders, recipes, shopping lists) for a food business, with an MCP server on top that works with both Claude and ChatGPT. 37% of orders now come through the site, and the shop itself runs at $0/month. The code is private. See it live at [cateringpowlosku.pl](https://cateringpowlosku.pl).
